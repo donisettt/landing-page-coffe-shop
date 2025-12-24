@@ -22,7 +22,7 @@ function loadComponent(componentId, componentFile) {
 document.addEventListener('DOMContentLoaded', function() {
     loadComponent('hero-component', 'hero.html');
     loadComponent('services-component', 'services.html');
-    loadComponent('products-component', 'products.html');
+    loadComponent('products-component', 'products-section.html');
     loadComponent('testimonials-component', 'testimonials.html');
     loadComponent('footer-component', 'footer.html');
     
